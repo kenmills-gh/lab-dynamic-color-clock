@@ -1,0 +1,37 @@
+/* Reset basic margins and set a clean font */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Center everything on the screen with a dark, modern background */
+.clock-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  background-color: #0f172a; /* Deep Navy Blue */
+  font-family: "Inter", "Segoe UI", sans-serif;
+}
+
+h1 {
+  color: #94a3b8; /* Slate gray */
+  margin-bottom: 20px;
+  font-size: 1.5rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+/* Style the p tag holding the date-fns format */
+.clock-display {
+  background-color: #1e293b; /* Slightly lighter navy for contrast */
+  padding: 30px 50px;
+  border-radius: 12px;
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #06b6d4; /* Bright Cyan (Satisfies the extra color requirement) */
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+  border: 1px solid #334155;
+}
