@@ -1,16 +1,25 @@
-# React + Vite
+# Building a Dynamic React Clock
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Follow these steps to build, style, and run your dynamic clock application using React, Vite, and `date-fns`.
 
-Currently, two official plugins are available:
+## Step 1: Set Up the Project Structure
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+First, navigate to your generated Vite project directory in your terminal. Install the default dependencies and the `date-fns` package:
 
-## React Compiler
+```bash
+# Install default Vite dependencies
+npm install
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+# Install date-fns for time formatting
+npm install date-fns
+```
 
-## Expanding the ESLint configuration
+## Step 2: Run the Application
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```
+npm run dev
+```
+
+## How the clock should look
+
+![Screenshot of clock](image.png)
